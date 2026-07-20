@@ -1,0 +1,38 @@
+{
+  "name": "llamadeck",
+  "version": "1.0.0",
+  "description": "Control local llama.cpp models and the managed LiteLLM proxy through LlamaDeck.",
+  "author": {
+    "name": "Ahmed Fatih Akpolat",
+    "url": "https://github.com/afatihakpolat"
+  },
+  "homepage": "https://github.com/afatihakpolat/llamadeck-codex-plugin",
+  "repository": "https://github.com/afatihakpolat/llamadeck-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "llamadeck",
+    "llama.cpp",
+    "litellm",
+    "local-llm",
+    "automation"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "LlamaDeck",
+    "shortDescription": "Control llama.cpp and LiteLLM through LlamaDeck.",
+    "longDescription": "Teach Codex to inspect and safely control LlamaDeck templates, llama.cpp backends, model servers, logs, and the managed LiteLLM proxy through the public CLI.",
+    "developerName": "Ahmed Fatih Akpolat",
+    "category": "Productivity",
+    "capabilities": [
+      "CLI automation",
+      "Local model control",
+      "LiteLLM management"
+    ],
+    "websiteURL": "https://github.com/afatihakpolat/llamadeck",
+    "defaultPrompt": [
+      "Inspect my LlamaDeck status and report what is running.",
+      "Validate and start a LlamaDeck template.",
+      "Check the managed LiteLLM proxy and list its models."
+    ]
+  }
+}
